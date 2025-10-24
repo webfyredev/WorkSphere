@@ -12,7 +12,7 @@ export default function NavBar(){
             <div>
                 <Link to="/" className="text-2xl font-semibold text-white cursor-pointer">WorkSphere</Link>
             </div>
-                <ul className='hidden md:flex'>
+                <ul className='hidden lg:flex'>
                     <li>
                         <Link to="/" className='px-7 py-2.5 text-sm text-white text-bold hover:bg-blue-600 hover:rounded-sm'>Home</Link>
                     </li>
@@ -29,9 +29,9 @@ export default function NavBar(){
                         <Link to="/register" className='px-8 py-2.5 text-sm text-white text-bold hover:bg-blue-600 hover:rounded-sm bg-blue-500/30 rounded-sm'>Sign Up</Link>
                     </li>
                 </ul>
-                <button className='md:hidden cursor-pointer text-white p-2' onClick={() => setIsOpen(!isOpen)}>{isOpen ? <X size={30}/> : <Menu size={30} />}</button>
+                <button className='lg:hidden cursor-pointer text-white p-2' onClick={() => setIsOpen(!isOpen)}>{isOpen ? <X size={30}/> : <Menu size={30} />}</button>
                 {isOpen  && (
-                    <motion.div {...ScrollUp} className='absolute top-15.5 left-0 w-full h-auto bg-linear-to-r from-blue-500 to-blue-600 flex md:hidden z-1'>
+                    <motion.div {...ScrollUp} className='absolute top-15.5 left-0 w-full h-auto bg-linear-to-r from-blue-500 to-blue-600 flex lg:hidden z-1'>
                         <ul className='flex flex-col font-medium space-y-4 p-6'>
                             <li className='mb-5'>
                                 <Link to="/" className='px-8 py-2.5 text-sm text-white text-bold hover:text-blue-300 hover:rounded-sm bg-blue-500/30 rounded-sm'>Home</Link>
