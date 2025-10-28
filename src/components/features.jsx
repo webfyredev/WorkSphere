@@ -6,9 +6,9 @@ export default function Features(){
     const icons = {Users, Award, Cpu, HeartHandshake}
     return(
         <>
-            <div className="w-full md:h-100 h-auto my-10 flex flex-col">
-                <motion.h2 {...ScrollUp} className="text-2xl font-semibold my-5 w-full h-10 flex justify-center items-center text-blue-500">WHY CHOOSE US</motion.h2>
-                <div className="w-full md:h-100 h-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 px-10 ml-5 md:ml-0 md:p-3 mt-5 md:mt-0">
+            <div className="w-full lg:h-100 h-auto my-10 flex flex-col">
+                <motion.h2 {...ScrollUp} className="text-xl md:text-2xl font-semibold my-5 w-full h-10 flex justify-center items-center text-blue-500">WHY CHOOSE US</motion.h2>
+                <div className="w-full lg:h-100 h-auto grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 px-10 ml-5 md:ml-0 md:p-3 mt-5 md:mt-0">
                     {reasons.map((data, index) =>{
                         // const 
                         const Icon = icons[data.icon];

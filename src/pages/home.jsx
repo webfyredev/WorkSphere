@@ -17,10 +17,10 @@ export default function Home(){
     return(
         <>
             <NavBar />
-            <div className="w-full h-[90vh] relative overflow-hidden">
+            <div className="w-full md:h-[80vh] lg:h-[90vh] h-[85vh] relative overflow-hidden">
                 <img src={bgSlider}  className="w-full h-full object-cover"/>
-                <div className="absolute w-full h-full inset-0 bg-black/45 px-5">
-                    <div className="w-200 h-100 absolute top-25 p-5">
+                <div className="absolute w-full h-full inset-0 bg-black/45 md:px-5">
+                    <div className="lg:w-200 md:w-180 h-100 w-full absolute top-30 md:top-45 p-5">
                         <motion.h3 {...ScrollUp} className="text-3xl sm:w-130 md:text-[2.8rem] font-bold text-white mb-3 md:w-full w-90">
                             Best Place To Find Your <span className="text-blue-400">Dream Job</span>
                         </motion.h3>
@@ -28,16 +28,16 @@ export default function Home(){
                             Aliquam Vestibulum Cursus Felis. In Iaculis Iaculis Sapien Ac Condimentum. Vestibulum Congue Posuere Lacus, Id Tincidunt Pellentesque Dui Non, Semper Orci.
                         </motion.p>
                         <form className="w-full h-40">
-                        <div className="w-full h-30 md:h-12 flex justify-evenly md:justify-between mb-3 flex-col md:flex-row">
-                            <input type="text" placeholder="Tech Stacks" className="w-90 h-12 md:h-full px-2 bg-white hover:rounded-xs outline-blue-400 text-sm text-blue-400" />
-                            <input type="text" placeholder="Country / Location" className="w-90 h-12 md:h-full px-2 bg-white hover:rounded-xs outline-blue-400 text-sm text-blue-400" />
+                        <div className="w-full h-30 lg:h-12 flex justify-evenly lg:justify-between mb-3 flex-col lg:flex-row">
+                            <input type="text" placeholder="Tech Stacks" className="lg:w-90 h-12 lg:h-full md:w-full  px-2 bg-white hover:rounded-xs outline-blue-400 text-sm text-blue-400" />
+                            <input type="text" placeholder="Country / Location" className="lg:w-90 h-12 lg:h-full md:w-full px-2 bg-white hover:rounded-xs outline-blue-400 text-sm text-blue-400" />
                         </div>
-                        <motion.button {...ScrollUp} type="submit" className="w-90 py-3 bg-linear-to-r from-blue-500 to-blue-600 text-white cursor-pointer text-left px-3 font-semibold rounded-sm hover:bg-blue-800 hover:scale-105 transition animation-100">Search Job</motion.button>
+                        <motion.button {...ScrollUp} type="submit" className="lg:w-90 md:w-full w-full py-3 bg-linear-to-r from-blue-500 to-blue-600 text-white cursor-pointer text-left px-3 font-semibold rounded-sm hover:bg-blue-800 hover:scale-105 transition animation-100">Search Job</motion.button>
                         </form>
                     </div>
                 </div>
             </div>
-            <div className="md:my-10 mb-5 w-full h-[220vh] sm:h-[140vh] md:h-[80vh] flex flex-col items-center md:px-10 px-7 ">
+            <div className="lg:my-10 mb-5 w-full h-[220vh] md:h-[140vh] h-auto lg:h-[80vh] flex flex-col items-center lg:px-10 px-7">
                 <motion.h2 {...scrollRight} className="mt-10 text-3xl font-semibold text-blue-400">Our Work Process</motion.h2>
                 <motion.p {...scrollLeft} className="text-xs text-gray-700 mt-2 text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint perspiciatis dolor iste quae vero praesentium doloribus deleniti vel nesciunt porro!</motion.p>
                 <motion.div {...ScrollUp} className="w-full h-[75%] mt-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 md:px-5">
@@ -134,8 +134,8 @@ export default function Home(){
             <Job />
             <Company />
             <div>
-            <motion.h2 {...ScrollUp} className="text-xl md:text-2xl font-semibold mt-15 mb-2 mt-10 w-full h-10 flex justify-center items-center text-blue-500">Meet Our Expert Staff &amp; Their Tech Stacks</motion.h2>
-            <div className="w-full md:px-8 px-3 ml-5 md:ml-0 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
+            <motion.h2 {...ScrollUp} className="text-lg md:text-xl lg:text-2xl font-semibold mt-15 mb-2 mt-10 w-full h-10 flex justify-center items-center text-blue-500">Meet Our Expert Staff &amp; Their Tech Stacks</motion.h2>
+            <div className="w-full lg:px-8 px-3 ml-5 lg:ml-0 grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
                 {StaffData.map((staff) =>(
                 <motion.div {...scrollLeft} {...CardHover} className="w-[90%] flex flex-col shadow-[0_0_10px_rgba(0,0,0,0.1)] rounded-sm items-center my-5">
                     <img src={staff.img} className="w-20 h-20 mt-10 mb-5 rounded-full shadow-[0_0_10px_rgba(0,0,0,0.1)] object-cover"/>
