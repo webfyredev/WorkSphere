@@ -37,7 +37,7 @@ export default function Home(){
                     </div>
                 </div>
             </div>
-            <div className="lg:my-10 mb-5 w-full h-[220vh] md:h-[140vh] h-auto lg:h-[80vh] flex flex-col items-center lg:px-10 px-7  border-2 border-red-500">
+            <div className="lg:my-10 mb-5 w-full h-[220vh] md:h-[140vh] h-auto lg:h-[80vh] flex flex-col items-center lg:px-10 px-7">
                 <motion.h2 {...scrollRight} className="mt-10 text-3xl font-semibold text-blue-400">Our Work Process</motion.h2>
                 <motion.p {...scrollLeft} className="text-xs text-gray-700 mt-2 text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint perspiciatis dolor iste quae vero praesentium doloribus deleniti vel nesciunt porro!</motion.p>
                 <motion.div {...ScrollUp} className="w-full h-[75%] mt-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 md:px-5">
